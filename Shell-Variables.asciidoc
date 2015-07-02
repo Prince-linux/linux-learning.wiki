@@ -1,0 +1,5 @@
+RANDOM
+
+$RANDOM generates numbers between 0 and maximum.
+each and every time the command is typed the output changes because the numbers are ran in a shuffling mode as well as randomly.
+    This command may be useful when writing a program that generates or run integers or prices, or quantity and etc.
