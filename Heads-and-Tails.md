@@ -2,18 +2,21 @@ Head - Outputs the first part of files.
 
 Tail - Outputs the last part of files.
 
-1. head -n 5 /etc/passwd -- daemon:x:1:1:daemon:/usr/sbin:/bin/sh
+1. head -n 5 /etc/passwd -- 
+daemon:x:1:1:daemon:/usr/sbin:/bin/sh
 bin:x:2:2:bin:/bin:/bin/sh
 sys:x:3:3:sys:/dev:/bin/sh
 sync:x:4:65534:sync:/bin:/bin/sync
 This prints the first part of users on the system.
 
-2. tail -n 3 /etc/passwd -- go:x:116:125:Go User,,,:/var/go:/bin/bash
+2. tail -n 3 /etc/passwd -- 
+go:x:116:125:Go User,,,:/var/go:/bin/bash
 guest:x:1001:1001:guest,,,:/home/guest:/bin/bash
 prince:x:1002:1002:Prince,,,:/home/prince:/bin/bash
 This prints the last part of users on the system
 
-3. dmesg | tail -n 10 -- [61820.148759] usb 1-1.2: USB disconnect, device number 8
+3. dmesg | tail -n 10 -- 
+[61820.148759] usb 1-1.2: USB disconnect, device number 8
 [61820.162671] ipheth 1-1.2:4.2: Apple iPhone USB Ethernet now disconnected
 [61820.362996] usb 1-1.2: new high-speed USB device number 9 using ehci-pci
 [61820.459526] usb 1-1.2: New USB device found, idVendor=05ac, idProduct=1297
@@ -25,7 +28,8 @@ This prints the last part of users on the system
 [61820.569923] IPv6: ADDRCONF(NETDEV_UP): eth1: link is not ready
 The dmesg command print or controls the kernel ring buffer. It's default action is to read all messages from the kernel ring buffer. so together with the pipe command which includes the tail command too, this printed the last 10 part of the kernel ring buffer.
 
-4. cat /usr/share/dict/words | head -n 100 | tail -n 10 -- Acuff
+4. cat /usr/share/dict/words | head -n 100 | tail -n 10 -- 
+Acuff
 Acuff's
 Ada
 Ada's
@@ -37,13 +41,16 @@ Adan's
 Adana
 The cat command concatenate files and prints it on the standard output. This command together with the first pipe command | head -n 100 searches through the /usr/share/dict/words and prints the first hundred words in the dictionary but the second pipe command | tail -n 10 cuts the list short by sorting through the first hunderd and printing the last 10 words of the first hundred words in the path.
 
-5. cat /etc/passwd | grep bash | tail -n 1 -- prince:x:1002:1002:Prince,,,:/home/prince:/bin/bash
+5. cat /etc/passwd | grep bash | tail -n 1 -- 
+prince:x:1002:1002:Prince,,,:/home/prince:/bin/bash
 This command searches through users on the system and with the pipe command | grep bash sorts users who are logged into the shell console and with the second pipe command | tail -n 1 prints out the last user on the system .
-6. ls | tail -n 2 -- some-words.txt
+6. ls | tail -n 2 -- 
+some-words.txt
 sorted_fruit.txt
 This sorts through files on the system and together with the pipe command | tail -2 prints out and lists the last 2 files on the system.
 
-7. ls ~ | grep D | head -n 1 -- Desktop
+7. ls ~ | grep D | head -n 1 -- 
+Desktop
 This sorts through files on the sytem and together with the first pipe command | grep D sorts through files starting with only D and also with the second pipe command | head -n 1 list the first file .
 
 8. /sbin/ifconfig | grep '^[a-z] | tail -n 2 -- This 
