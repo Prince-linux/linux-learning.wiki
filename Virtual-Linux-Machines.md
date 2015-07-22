@@ -9,7 +9,7 @@
 7.I then selected the option dynamically allocated
 8. I set the size to 8gb as file size and study as its location
 9.And the virtual machine was ready to be created
-1o. I returned to the Virtual-box manager and clicked on the option Start
+10. I returned to the Virtual-box manager and clicked on the option Start
 11. I chose a virtual optical disk file from my "HOME" directory and then I started installation
 12 .I selected the option install without graphical
 13. Set the language for the installation process to English
@@ -23,8 +23,10 @@
 21. I then set up my partition, chose Guided- use entire disk option, chose my VBOX HARDDISK, chose the option "All files in one partition" and then wrote changes to the disks.
 22. Installation of base system started , chose not to install additional packages and also not install a network mirror, installed ssh server and print server.
 23.I installed the GRUB boot loader to the master boot record and my systems were ready.
- Additional Informatuon | Virtual machine 1 - study1 | Virtual machine 2 - study2 |
------------------------ |-----------------------------------------|-----------------------------|
+
+
+ Additional Information | Virtual machine 1 - study1 | Virtual machine 2 - study2 |
+----------------------- |----------------------------|----------------------------|
 Hostname --fqdn | study.prince.lcl | study2.prince.lcl |
 uname -a        | Linux study 3.2.0-4 amd64 #1 SMP Debian 3.2.46-1 x86_64 GNU/LINUX | Linux study2 3.2.0-4 amd64 #1 SMP Debian 3.2.46-1 x86_64 GNU/LINUX |
 
