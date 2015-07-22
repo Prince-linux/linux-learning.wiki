@@ -23,8 +23,8 @@
 21. I then set up my partition, chose Guided- use entire disk option, chose my VBOX HARDDISK, chose the option "All files in one partition" and then wrote changes to the disks.
 22. Installation of base system started , chose not to install additional packages and also not install a network mirror, installed ssh server and print server.
 23.I installed the GRUB boot loader to the master boot record and my systems were ready.
-24.  Additional Informatuon |Virtual machine 1 - study1               |  Virtual machine 2 - study2
----------------------------------------------|-----------------------------------------|
-Hostname --fqdn | study.prince.lcl     |  study2.prince.lcl
-uname -a        | Linux study 3.2.0-4 amd64 #1 SMP Debian 3.2.46-1 x86_64 GNU/LINUX | Linux study2 3.2.0-4 amd64 #1 SMP Debian 3.2.46-1 x86_64 GNU/LINUX 
+ Additional Informatuon |Virtual machine 1 - study1               |  Virtual machine 2 - study2 |
+----------------------- |-----------------------------------------|-----------------------------|
+Hostname --fqdn | study.prince.lcl     |  study2.prince.lcl |
+uname -a        | Linux study 3.2.0-4 amd64 #1 SMP Debian 3.2.46-1 x86_64 GNU/LINUX | Linux study2 3.2.0-4 amd64 #1 SMP Debian 3.2.46-1 x86_64 GNU/LINUX |
 
