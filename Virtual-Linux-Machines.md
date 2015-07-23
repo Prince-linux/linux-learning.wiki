@@ -29,12 +29,12 @@
 ----------------------- |----------------------------|----------------------------|
 Hostname --fqdn | study.prince.lcl | study2.prince.lcl |
 uname -a        | Linux study 3.2.0-4 amd64 #1 SMP Debian 3.2.46-1 x86_64 GNU/LINUX | Linux study2 3.2.0-4 amd64 #1 SMP Debian 3.2.46-1 x86_64 GNU/LINUX |
-/sbin/ifconfig eth0 |UP BROADCAST MULTICAST  MTU:1500  Metric:1  
-                    |  RX packets:0 errors:0 dropped:0 overruns:0 frame:0
-                    | TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
-                    |  collisions:0 txqueuelen:1000 
-                    |  RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
-                    | Interrupt:20 Memory:f2500000-f2520000 
+/sbin/ifconfig eth0 |UP BROADCAST MULTICAST  MTU:1500  Metric:1  |UP BROADCAST MULTICAST  MTU:1500  Metric:1 |
+    |  RX packets:0 errors:0 dropped:0 overruns:0 frame:0| RX packets:0 errors:0 dropped:0 overruns:0 frame:0|
+    | TX packets:0 errors:0 dropped:0 overruns:0 carrier:0|TX packets:0 errors:0 dropped:0 overruns:0 carrier:0|
+    |  collisions:0 txqueuelen:1000 |collisions:0 txqueuelen:1000 |
+    |  RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)| RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)|
+    | Interrupt:20 Memory:f2500000-f2520000 | Interrupt:20 Memory:f2500000-f2520000 |
                       
          
 
