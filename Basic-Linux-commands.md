@@ -1,10 +1,12 @@
-ls  : this command list files and folders in a directory
-cat : this command prints files to the screen
-pwd : this command shows where you are in a directory
-mkdir : this command creates a directory
-rmdir : This command removes or deletes a directory
-cd : this command changes a directory
-sleep : this command helps the cpu  not to overload especially in the terminal
+Commands | How they Operates |
+---------|-------------------|
+ls       | this command list files and folders in a directory
+cat      | this command prints files to the screen
+pwd      | this command shows where you are in a directory
+mkdir    | this command creates a directory
+rmdir    | This command removes or deletes a directory
+cd       | this command changes a directory
+sleep    | this command helps the cpu  not to overload especially in the terminal
 echo : this command prints text to the screen
 tr 'a-z' 'A-Z' : this command changes from lower case letters to uppercase
 uniq : this command together with the |(pipe) helps to eliminate duplicated words
