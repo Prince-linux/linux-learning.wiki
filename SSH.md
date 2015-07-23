@@ -45,21 +45,21 @@
 - Task: ssh-server
 
 ## Study 
-Package: openssh-server
-Priority: optional
-Section: net
-Installed-Size: 709
-Maintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>
-Architecture: amd64
-Source: openssh
-Version: 1:6.0p1-4+deb7u1
+- Package: openssh-server
+- Priority: optional
+- Section: net
+- Installed-Size: 709
+- Maintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>
+- Architecture: amd64
+- Source: openssh
+- Version: 1:6.0p1-4+deb7u1
 
 ### Study2
-Package: openssh-server
-Priority: optional
-Section: net
-Installed-Size: 708
-Maintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>
-Architecture: amd64
-Source: openssh
-Version: 1:6.0p1-4
+- Package: openssh-server
+- Priority: optional
+- Section: net
+- Installed-Size: 708
+- Maintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>
+- Architecture: amd64
+- Source: openssh
+- Version: 1:6.0p1-4
