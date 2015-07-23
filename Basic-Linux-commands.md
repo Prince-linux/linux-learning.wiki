@@ -20,15 +20,16 @@ man | this command prints manual of a command
 su | this command switches to root user
 passwd | this command helps in changing passwords.
 df   |This command is used to find out how much space is available on various partitions on a system. with -h option it makes the output readable and simple. in other words makes it humanly readable.
-uname |       -a, --all
+uname |      
+|     -a,        | --all
               print  all  information,  in the following order, except omit -p
               and -i if unknown:
 
-|       |-s, --kernel-name
+|  -s,  | --kernel-name
               print the kernel name
 
-|       |-n, --nodename
+|   -n,    | --nodename
               print the network node hostname
 
-|       |-r, --kernel-release
+|  -r,     | --kernel-release
               print the kernel release
