@@ -1,15 +1,15 @@
 # Host Machine
-Package: openssh-server <
-Priority: optional<
-Section: net<
-Installed-Size: 804
-Maintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>
-Architecture: amd64
-Source: openssh
-Version: 1:5.5p1-6+squeeze5
-Replaces: openssh-client (<< 1:3.8.1p1-11), ssh, ssh-krb5
-Provides: ssh-server
-Depends: libc6 (>= 2.8), libcomerr2 (>= 1.01), libgssapi-krb5-2 (>= 1.8+dfsg), libkrb5-3 (>= 1.6.dfsg.2), libpam0g (>= 0.99.7.1), libselinux1 (>= 1.32), libssl0.9.8 (>= 0.9.8m-1), libwrap0 (>= 7.6-4~), zlib1g (>= 1:1.1.4), debconf (>= 1.2.0) | debconf-2.0, openssh-client (= 1:5.5p1-6+squeeze5), libpam-runtime (>= 0.76-14), libpam-modules (>= 0.72-9), adduser (>= 3.9), dpkg (>= 1.9.0), lsb-base (>= 3.2-13), openssh-blacklist, procps
+-Package: openssh-server 
+-Priority: optional
+-Section: net
+-Installed-Size: 804
+-Maintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>
+-Architecture: amd64
+-Source: openssh
+-Version: 1:5.5p1-6+squeeze5
+-Replaces: openssh-client (<< 1:3.8.1p1-11), ssh, ssh-krb5
+-Provides: ssh-server
+-Depends: libc6 (>= 2.8), libcomerr2 (>= 1.01), libgssapi-krb5-2 (>= 1.8+dfsg), libkrb5-3 (>= 1.6.dfsg.2), libpam0g (>= 0.99.7.1), libselinux1 (>= 1.32), libssl0.9.8 (>= 0.9.8m-1), libwrap0 (>= 7.6-4~), zlib1g (>= 1:1.1.4), debconf (>= 1.2.0) | debconf-2.0, openssh-client (= 1:5.5p1-6+squeeze5), libpam-runtime (>= 0.76-14), libpam-modules (>= 0.72-9), adduser (>= 3.9), dpkg (>= 1.9.0), lsb-base (>= 3.2-13), openssh-blacklist, procps
 Recommends: xauth, openssh-blacklist-extra
 Suggests: ssh-askpass, rssh, molly-guard, ufw
 Conflicts: rsh-client (<< 0.16.1-1), sftp, ssh (<< 1:3.8.1p1-9), ssh-krb5 (<< 1:4.3p2-7), ssh-nonfree (<< 2), ssh-socks, ssh2
