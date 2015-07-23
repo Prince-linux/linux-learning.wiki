@@ -1,7 +1,7 @@
-
-Package: openssh-server
-Priority: optional
-Section: net
+# Host Machine
+Package: openssh-server <
+Priority: optional<
+Section: net<
 Installed-Size: 804
 Maintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>
 Architecture: amd64
@@ -42,7 +42,7 @@ Homepage: http://www.openssh.org/
 Tag: admin::login, interface::daemon, network::server, protocol::ssh, role::program, security::authentication, security::cryptography, use::login, use::transmission
 Task: ssh-server
 
-# Study 
+## Study 
 Package: openssh-server
 Priority: optional
 Section: net
@@ -52,7 +52,7 @@ Architecture: amd64
 Source: openssh
 Version: 1:6.0p1-4+deb7u1
 
-## Study2
+### Study2
 Package: openssh-server
 Priority: optional
 Section: net
