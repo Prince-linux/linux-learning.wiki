@@ -42,12 +42,12 @@ uname -a        | Linux study 3.2.0-4 amd64 #1 SMP Debian 3.2.46-1 x86_64 GNU/LI
 -----------------------------|----------------------------|---------------------------|
 |Filesystem     |Size  Used Avail Use% Mounted on |       
 |---------------|---------------------------------|
-|rootfs         |230G  207G   11G  96% /          |
-|udev           | 10M     0   10M   0% /dev       |
-|tmpfs          |781M  776K  780M   1% /run       |
-|/dev/disk/by-uuid/78490ed3-dda4-4515-b53e-6c63f3cc5aad  |230G  207G   11G  96% / |
-|tmpfs          |5.0M  4.0K  5.0M   1% /run/lock |
-|tmpfs          |3.5G   40M  3.4G   2% /run/shm  |
+|rootfs         | 7.6G  926M  6.3G 13% /          | 7.6G  926M  6.3G 13% /
+|udev           | 10M     0   10M   0% /dev       | 10M     0   10M   0% /dev 
+|tmpfs          | 7.6G  926M  6.3G 13% /          | 7.6G  926M  6.3G 13% /
+|/dev/disk/by-uuid/78490ed3-dda4-4515-b53e-6c63f3cc5aad  |7.6G  926M  6.3G 13% / | 7.6G  926M  6.3G 13% / |
+|tmpfs          | 5 .0M    0   5.0M  0% /run/lock | 5.0M    0   5.0M  0% /run/lock 
+|tmpfs          | 480M    0   480M  0% /run/shm   | 480M    0   480M  0% /run/shm 
 
 
 
