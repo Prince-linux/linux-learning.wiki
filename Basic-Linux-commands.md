@@ -19,6 +19,5 @@ ls -a | this command list all files and folders in a directory
 man | this command prints manual of a command
 su | this command switches to root user
 passwd | this command helps in changing passwords.
-df   |This command is used to find out how much space is available on various partitions on a system. with the
-|     | -h option it makes the output readable and simple. in other words makes it humanly readable.
+df   |This command is used to find out how much space is available on various partitions on a system. with -h option it makes the output readable and simple. in other words makes it humanly readable.
 
