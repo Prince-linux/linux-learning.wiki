@@ -1,7 +1,7 @@
 # Host Machine
--Package: openssh-server 
--Priority: optional
--Section: net
+- Package: openssh-server 
+- Priority: optional
+- Section: net
 -Installed-Size: 804
 -Maintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>
 -Architecture: amd64
