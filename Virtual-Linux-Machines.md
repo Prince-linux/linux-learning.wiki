@@ -41,7 +41,7 @@ uname -a        | Linux study 3.2.0-4 amd64 #1 SMP Debian 3.2.46-1 x86_64 GNU/LI
 | Virtual machine 1 - study1 |                            |Virtual machine 2 - study2 |
 -----------------------------|----------------------------|---------------------------|
 |Filesystem     |Size  Used Avail Use% Mounted on |       
-----------------|---------------------------------|
+
 |rootfs         |230G  207G   11G  96% /
 |udev           | 10M     0   10M   0% /dev
 |tmpfs          |781M  776K  780M   1% /run
