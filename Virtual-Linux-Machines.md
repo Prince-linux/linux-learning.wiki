@@ -38,7 +38,8 @@ uname -a        | Linux study 3.2.0-4 amd64 #1 SMP Debian 3.2.46-1 x86_64 GNU/LI
                  
 
                              df -h  on both machines
-
+| Virtual machine 1 - study1 | Virtual machine 2 - study2 |
+-----------------------------|----------------------------|
 |Filesystem     |Size  Used Avail Use% Mounted on |
 ----------------|---------------------------------|
 |rootfs         |230G  207G   11G  96% /
