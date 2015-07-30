@@ -1,25 +1,25 @@
 # /etc/fstab    
   The  file fstab contains descriptive information about the various file systems.  fstab is only read by programs, and not written; it is  the  duty  of the  system  administrator  to properly create and maintain this file.  
          
-     Each filesystem is described on a separate line; fields on each  line  are  separated  by tabs or spaces.  Lines starting with '#' are comments, blank lines are ignored. The order of records in fstab  is  important  because  fsck(8), mount(8),  and  umount(8)  sequentially  iterate  through  fstab doing their thing. 
+Each filesystem is described on a separate line; fields on each  line  are  separated  by tabs or spaces.  Lines starting with '#' are comments, blank lines are ignored. The order of records in fstab  is  important  because  fsck(8), mount(8),  and  umount(8)  sequentially  iterate  through  fstab doing their thing. 
 
 Run this in the terminal cat /etc/fstab (This may differ from what is on your machine).
 
-#/etc/fstab: static file system information.
-#
-#Use 'blkid' to print the universally unique identifier for a
-#device; this may be used with UUID= as a more robust way to name devices
-#that works even if disks are added and removed. See fstab(5).
-#
-#<file system> <mount point>   <type>  <options>       <dump>  <pass>
-#/ was on /dev/sda1 during installation
-UUID=78490ed3-dda4-4515-b53e-6c63f3cc5aad /               ext4    errors=remount-ro 0       1
-#/media/backup was on /dev/sda3 during installation
-UUID=91fee0b8-a321-4605-9167-45c3d2fa19d0 /media/backup   ext4    defaults        0       2
-#swap was on /dev/sda2 during installation
-UUID=8933bb72-3dbb-4b13-87fa-ed5149429bbb none            swap    sw              0       0
-/dev/sr0        /media/cdrom0   udf,iso9660 user,noauto     0       0
-/dev/sdb1       /media/usb0     auto    rw,user,noauto  0       0                          
+ # /etc/fstab: static file system information.
+ #
+ # Use 'blkid' to print the universally unique identifier for a
+ # device; this may be used with UUID= as a more robust way to name devices
+ # that works even if disks are added and removed. See fstab(5).
+ #
+ # <file system> <mount point>   <type>  <options>       <dump>  <pass>
+ # / was on /dev/sda1 during installation
+ UUID=78490ed3-dda4-4515-b53e-6c63f3cc5aad /               ext4    errors=remount-ro 0       1
+ # /media/backup was on /dev/sda3 during installation
+ UUID=91fee0b8-a321-4605-9167-45c3d2fa19d0 /media/backup   ext4    defaults        0       2
+ # swap was on /dev/sda2 during installation
+ UUID=8933bb72-3dbb-4b13-87fa-ed5149429bbb none            swap    sw              0       0
+ /dev/sr0        /media/cdrom0   udf,iso9660 user,noauto     0       0
+ /dev/sdb1       /media/usb0     auto    rw,user,noauto  0       0                          
 
 # FIRST FIELD
 The first field (fs spec) describes the block special device or remote filesystem to be mounted.                                                                                                            
