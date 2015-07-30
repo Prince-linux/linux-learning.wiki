@@ -1,4 +1,4 @@
- # /etc/fstab    
+# /etc/fstab    
   The  file fstab contains descriptive information about the various file systems.  fstab is only read by programs, and not written; it is  the  duty  of the  system  administrator  to properly create and maintain this file.  
          
      Each filesystem is described on a separate line; fields on each  line  are  separated  by tabs or spaces.  Lines starting with '#' are comments, blank lines are ignored. The order of records in fstab  is  important  because  fsck(8), mount(8),  and  umount(8)  sequentially  iterate  through  fstab doing their thing. 
