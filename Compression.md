@@ -9,7 +9,8 @@ filename|orig size|gzip size|gzip%|gzip/gunzip time|bzip2 size|bzip2%|bzip2/bunz
         |         |         |     |real  0m0.020s | | |real  0m0.005s | | | real 0m0.005s     |
 Lorenzo.odt | 9.9K | 7.4K | |real 0m0.016s | 8.0k | |real 0m0.010s |7.3K | |real 0m0.018s |
             |      |      | |real 0m0.006s |      | |real 0m0.003s | | | real 0m0.004s |
-
-
+gems.png |77K |75K | |real 0m0.023s |76K | |real 0m0.023s |76K | |real 0m0.038s |
+         | | | |real 0m0.007s | | |real	0m0.010s | | | real 0m0.015s |
+ 
                              
                              
