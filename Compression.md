@@ -15,6 +15,16 @@ gems.png |77K |75K | |real 0m0.023s |76K | |real 0m0.023s |76K | |real 0m0.038s 
                 |   | | |real 0m3.388s | | |real 0m37.528s | | |real 0m20.735s |
 Koda nkwa boodooo.mp3 |5.8M |5.8M | |real 0m0.365s |5.8M | |real 0m1.336s |5.8M | | real 0m2.459s|
        |   |  |  |real 0m0.062s | | |real 0m0.719s | | |real 0m0.259s|
+nano-jfp.pdf |212K |191K | |real 0m0.041s |191K | |real	0m0.049s |189K | |real 0m0.083s |
+           |  | |  |real 0m0.010s | | |real 0m0.021s | | | real	0m0.020s |
+Tank.svg |44K |5.4K | |real 0m0.018s |5.1K | |real 0m0.012s |4.5K | |real 0m0.028s |
+         |  |   |   |real 0m0.005s | | | real 0m0.004s | | |real 0m0.004s |
+vim.basic | 1.8M |970K | |real 0m0.179s|910K | |real 0m0.235s |819K | |real 0m0.988s |
+         |   |  |  |real 0m0.034s | | |real 0m0.148s | | |real 0m0.077s |
+joselyn-Dumas.jpg |202K |189K | |real 0m0.038s|190K | |real 0m0.050s |190K | |real 0m0.078s |
+     |  | |  |real 0m0.010s | |  |real 0m0.026s | | |real	0m0.017s |
+look better dvd.avi |701M |697M | |real	0m44.761s |695M | |real	2m51.642s |695M | |real	7m19.571s | 
+              |  |   |  |real	0m7.536s | | |real 1m34.452s  | | |real	0m38.965s | 
  
  
                              
