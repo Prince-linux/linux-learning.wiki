@@ -12,7 +12,7 @@ Lorenzo.odt | 9.9K | 7.4K | |real 0m0.016s | 8.0k | |real 0m0.010s |7.3K | |real
 gems.png |77K |75K | |real 0m0.023s |76K | |real 0m0.023s |76K | |real 0m0.038s |
          | | | |real 0m0.007s | | |real	0m0.010s | | | real 0m0.015s |
 39.flv |312M |291M | |real 0m20.479s |275M | |real 0m59.010s |255M | |real 3m20.046s
-                |   | | |real 0m3.388s | | |real 0m37.528s |
+                |   | | |real 0m3.388s | | |real 0m37.528s | | |real 0m20.735s |
  
  
                              
