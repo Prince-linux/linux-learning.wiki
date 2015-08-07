@@ -5,8 +5,10 @@ Compression is useful because it helps reduce resource usage, such as data stora
 
 filename|orig size|gzip size|gzip%|gzip/gunzip time|bzip2 size|bzip2%|bzip2/bunzip2 time|xz size|xz%|xz/unxz|    
 --------|---------|---------|-----|----------------|----------|------|------------------|-------|---|-------|
-GPL -3  | 35k     | 12k     |     |real  0m0.030s |11K | |real 0m0.031s |12K | |real 0m0.059s |
+**GPL -3 ** | 35k | 12k     |     |real  0m0.030s |11K | |real 0m0.031s |12K | |real 0m0.059s |
         |         |         |     |real  0m0.020s | | |real  0m0.005s | | | real 0m0.005s     |
+Lorenzo.odt | 9.9K | 7.4K | | | real 0m0.016s | 8.0k | |real 0m0.010s | |7.3K |real 0m0.018s |
+            |      |      | | | real 0m0.006s |      | |real 0m0.003s | | |real	0m0.004s |
 
 
                              
