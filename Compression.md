@@ -25,6 +25,9 @@ joselyn-Dumas.jpg |202K |189K | |real 0m0.038s|190K | |real 0m0.050s |190K | |re
      |  | |  |real 0m0.010s | |  |real 0m0.026s | | |real	0m0.017s |
 look better dvd.avi |701M |697M | |real	0m44.761s |695M | |real	2m51.642s |695M | |real	7m19.571s | 
               |  |   |  |real	0m7.536s | | |real 1m34.452s  | | |real	0m38.965s | 
+
+** Summary 
+
  
  
                              
